@@ -3,8 +3,8 @@
 Chat interface for an AI-powered chatbot.
 Built with Next.js, Tailwind CSS, Axios and Socket.io client.
 
-**Live demo:** https://your-app.vercel.app
-**Backend repo:** https://github.com/<your-username>/chatbot-app-backend
+**Live demo:** https://chatbot-app-frontend-pi.vercel.app
+**Backend repo:** https://github.com/sruthi28021998/chatbot-app-backend.git
 
 ## Features
 - Sign up, log in, protected pages
